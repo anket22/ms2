@@ -1,0 +1,7 @@
+{
+  "name": "MySage",
+  "description": "A comprehensive system for clinics to manage Prior Authorization, Eligibility Verification, Personal Injury, and EOB Posting workflows with OCR-powered intake.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
